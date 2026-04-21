@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetZen | Cheerful Pet Care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap 3 CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- Font Awesome 4.7 CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <!-- Select2 CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/css/select2.min.css" rel="stylesheet" />
+  <!-- SweetAlert 1 CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/1.1.3/sweetalert.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a href="#" class="brand" aria-label="PetZen home">
+        <span class="brand-icon"><i class="fa fa-paw"></i></span>
+        <span class="brand-text">PetZen</span>
+      </a>
+
+      <nav class="site-nav hidden-xs">
+        <a href="#services">Services</a>
+        <a href="#features">Features</a>
+        <a href="#adoption">Adoption</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#" class="button button-ghost hidden-xs" data-toggle="modal" data-target="#authModal">Log in</a>
+        <a href="#" class="button button-primary" data-toggle="modal" data-target="#bookingModal">Book now</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Centered Hero -->
+      <section class="hero-centered text-center">
+        <div class="hero-content">
+          <span class="eyebrow"><i class="fa fa-sun-o"></i> Warm & stress-free support</span>
+          <h1>Care, bookings, routines, and adoption in one cheerful home.</h1>
+          <p class="lead-text">
+            PetZen helps pet owners book trusted services, manage daily routines, and discover the right care decisions without the usual stress.
+          </p>
+          <div class="hero-actions center-block" style="margin-top: 24px;">
+            <a href="#" class="button button-primary button-lg" data-toggle="modal" data-target="#bookingModal">Start caring smarter</a>
+          </div>
+        </div>
+
+        <div class="hero-blobs">
+          <div class="stats-card stat-cyan">
+            <strong>5</strong>
+            <span>Core Services</span>
+          </div>
+          <div class="stats-card stat-teal">
+            <strong>24/7</strong>
+            <span>Smart Planner</span>
+          </div>
+          <div class="stats-card stat-indigo">
+            <strong>100%</strong>
+            <span>Joyful Pets</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section class="services-zigzag" id="services">
+        <div class="section-heading">
+          <h2>Everything your pet needs, all in one place.</h2>
+          <p>From routine grooming to adoption support, we bring essential pet care services into a warm experience.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa fa-scissors"></i>
+            </div>
+            <h3>Pet Grooming</h3>
+            <p>Book refresh sessions that keep pets clean, comfortable, and happy. Professional grooming services for all breeds.</p>
+            <a href="#" class="button button-ghost" data-toggle="modal" data-target="#bookingModal">Book Groomer</a>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa fa-heartbeat"></i>
+            </div>
+            <h3>Veterinary Care</h3>
+            <p>Schedule veterinary appointments, reminders, and checkups with complete confidence. Your pet's health is our priority.</p>
+            <a href="#" class="button button-ghost" data-toggle="modal" data-target="#bookingModal">Book Vet</a>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa fa-home"></i>
+            </div>
+            <h3>Pet Boarding</h3>
+            <p>Find safe and caring spaces for overnight stays and longer visits. Trusted pet sitters ready to help.</p>
+            <a href="#" class="button button-ghost" data-toggle="modal" data-target="#bookingModal">Find Boarding</a>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa fa-user"></i>
+            </div>
+            <h3>Pet Sitting</h3>
+            <p>Arrange trusted support when your pets need company and supervision. In-home care available.</p>
+            <a href="#" class="button button-ghost" data-toggle="modal" data-target="#bookingModal">Find Sitter</a>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa fa-cutlery"></i>
+            </div>
+            <h3>Nutrition Planning</h3>
+            <p>Get personalized nutrition plans and dietary recommendations for your pet's specific needs and health goals.</p>
+            <a href="#" class="button button-ghost" data-toggle="modal" data-target="#bookingModal">Get Plan</a>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa fa-graduation-cap"></i>
+            </div>
+            <h3>Training Classes</h3>
+            <p>Professional training classes for obedience, behavior modification, and skill development. All ages welcome.</p>
+            <a href="#" class="button button-ghost" data-toggle="modal" data-target="#bookingModal">Book Training</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature Narrative -->
+      <section class="feature-narrative" id="features">
+        <div class="section-heading">
+          <h2>Smart Features for Happy Pets</h2>
+          <p>Intelligent tools and personalized support to make pet care effortless and enjoyable.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card feature-teal">
+            <span class="eyebrow"><i class="fa fa-check-circle-o"></i> Smart Feature</span>
+            <h2>Pet Care Planner</h2>
+            <p>Create routines for feeding, walking, grooming, and vet visits so daily care feels calm, consistent, and organized.</p>
+            <ul class="checklist-smart">
+              <li><i class="fa fa-check"></i> Morning feeding reminder</li>
+              <li><i class="fa fa-check"></i> Afternoon walk schedule</li>
+              <li><i class="fa fa-check"></i> Vet follow-ups</li>
+            </ul>
+            <a href="#" class="button button-primary mt-3">Start Planning</a>
+          </div>
+
+          <div class="feature-card feature-indigo" id="adoption">
+            <span class="eyebrow"><i class="fa fa-heart"></i> Personalized support</span>
+            <h2>Pet Match & Adoption Assistant</h2>
+            <p>Answer a few simple questions and get thoughtful matches based on your lifestyle, home, and preferences.</p>
+            <div class="match-card-demo">
+              <h4>Suggested match: Milo, 2 yrs</h4>
+              <p>Playful, apartment-friendly, ideal for active evenings.</p>
+            </div>
+            <a href="#" class="button button-primary mt-3" id="adoptMatchBtn">See adoption options</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-brand">
+            <span class="brand-icon"><i class="fa fa-paw"></i></span>
+            <span class="brand-text">PetZen</span>
+          </div>
+          <p class="footer-tagline">Making pet care joyful and stress-free for every family member.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Pet Grooming</a></li>
+            <li><a href="#services">Veterinary Care</a></li>
+            <li><a href="#services">Pet Boarding</a></li>
+            <li><a href="#services">Pet Sitting</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Features</h4>
+          <ul>
+            <li><a href="#features">Care Planner</a></li>
+            <li><a href="#adoption">Pet Adoption</a></li>
+            <li><a href="#">Pet Profiles</a></li>
+            <li><a href="#">Appointment Booking</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 PetZen. All rights reserved. Made with <i class="fa fa-heart" style="color: var(--coral);"></i> for pet lovers.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Booking Modal -->
+  <div class="modal fade custom-modal" id="bookingModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title"><i class="fa fa-calendar-plus-o"></i> Book a Service</h4>
+        </div>
+        <div class="modal-body">
+          <form id="bookingForm">
+            <div class="form-group">
+              <label>Select Your Pet</label>
+              <select id="petSelect" class="form-control" required>
+                <option value="">Select your pet...</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Select Service</label>
+              <select id="serviceSelect" class="form-control" style="width:100%;" required>
+                <option value="">Loading services...</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Date</label>
+              <input type="date" class="form-control" id="bookingDate" required>
+            </div>
+            <div class="form-group">
+              <label>Preferred Time</label>
+              <input type="time" class="form-control" id="bookingTime" value="10:00">
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="button button-ghost" data-dismiss="modal">Close</button>
+          <button type="button" class="button button-primary" id="submitBooking">Confirm Booking</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Auth Modal (Login/Signup) -->
+  <div class="modal fade custom-modal" id="authModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-sm">
+      <div class="modal-content">
+        <div class="modal-header auth-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <!-- Nav tabs -->
+          <ul class="nav nav-tabs auth-tabs" role="tablist">
+            <li role="presentation" class="active"><a href="#loginTab" aria-controls="loginTab" role="tab" data-toggle="tab">Log In</a></li>
+            <li role="presentation"><a href="#signupTab" aria-controls="signupTab" role="tab" data-toggle="tab">Sign Up</a></li>
+          </ul>
+        </div>
+        <div class="modal-body">
+          <!-- Tab panes -->
+          <div class="tab-content">
+            <div role="tabpanel" class="tab-pane active fade in" id="loginTab">
+              <form id="loginForm">
+                <div class="form-group">
+                  <label>Email Address</label>
+                  <input type="email" class="form-control" id="loginEmail" placeholder="milo@example.com" required>
+                </div>
+                <div class="form-group">
+                  <label>Password</label>
+                  <input type="password" class="form-control" id="loginPass" placeholder="********" required>
+                </div>
+                <button type="submit" class="button button-primary btn-block" style="margin-top: 20px;">Secure Login</button>
+              </form>
+            </div>
+            <div role="tabpanel" class="tab-pane fade" id="signupTab">
+              <form id="signupForm">
+                <div class="form-group">
+                  <label>Full Name</label>
+                  <input type="text" class="form-control" id="signupName" placeholder="Luna Doe" required>
+                </div>
+                <div class="form-group">
+                  <label>Email Address</label>
+                  <input type="email" class="form-control" id="signupEmail" placeholder="luna@example.com" required>
+                </div>
+                <div class="form-group">
+                  <label>Password</label>
+                  <input type="password" class="form-control" id="signupPass" placeholder="********" required>
+                </div>
+                <button type="submit" class="button button-primary btn-block" style="margin-top: 20px;">Create Account</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- jQuery -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <!-- Bootstrap 3 JS -->
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <!-- Select2 JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/js/select2.min.js"></script>
+  <!-- SweetAlert 1 JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/1.1.3/sweetalert.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
